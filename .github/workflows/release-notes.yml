@@ -17,25 +17,24 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0 # Required for Calculate Version step (e.g. GitVersion)
           token: ${{ secrets.PAT || secrets.GITHUB_TOKEN }} # So we can commit to protected branches.
 
       - name: Install GitVersion
-        uses: gittools/actions/gitversion/setup@51d325634925d7d9ce0a7efc2c586c0bc2b9eee6 #v3.2.1
+        uses: gittools/actions/gitversion/setup@220647997b450f3e9364b6cf6a357197f17d924b #v4.7.2
         with:
           versionSpec: '6.3.0'
 
       - name: Determine Version
         id: gitversion
-        uses: gittools/actions/gitversion/execute@51d325634925d7d9ce0a7efc2c586c0bc2b9eee6 #v3.2.1
+        uses: gittools/actions/gitversion/execute@220647997b450f3e9364b6cf6a357197f17d924b #v4.7.2
         with:
-          useConfigFile: true
           updateProjectFiles: true
 
       - name: Install GitReleaseManager
-        uses: gittools/actions/gitreleasemanager/setup@51d325634925d7d9ce0a7efc2c586c0bc2b9eee6 #v3.2.1
+        uses: gittools/actions/gitreleasemanager/setup@220647997b450f3e9364b6cf6a357197f17d924b #v4.7.2
         with:
           versionSpec: '0.20.0'
 
@@ -53,7 +52,7 @@ jobs:
           cat CHANGELOG.md
 
       - name: 'Commit Change Log if it Changed'
-        uses: stefanzweifel/git-auto-commit-action@778341af668090896ca464160c2def5d1d1a3eb0 #v6.0.1
+        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c #v7.2.1
         with:
           commit_message: Committing auto generated change log.
           file_pattern: CHANGELOG.md
