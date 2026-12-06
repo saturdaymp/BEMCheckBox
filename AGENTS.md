@@ -6,7 +6,7 @@ BEMCheckBox is an open-source iOS checkbox library that provides beautiful, high
 
 ### Key Technologies
 - **Main Library**: Written in Swift
-- **Example Project**: Written in Objective-C
+- **Example Project**: Written in Swift
 - **Minimum iOS Version**: iOS 18
 - **Swift Tools Version**: 6.0+
 
@@ -19,16 +19,16 @@ BEMCheckBox/
 │   ├── BEMCheckBoxGroup.swift   # Radio button group functionality
 │   ├── BEMAnimationManager.swift # Animation handling
 │   └── BEMPathManager.swift     # Path drawing utilities
-├── Sample Project/              # Example iOS application (Objective-C)
+├── Sample Project/              # Example iOS application (Swift)
 │   ├── CheckBox.xcodeproj/      # Xcode project file
-│   ├── BEMCheckBox/             # Framework header files
+│   ├── BEMCheckBox/             # Framework Info.plist
 │   ├── CheckBox/                # Example app source code
 │   ├── CheckBoxTests/           # Unit tests
 │   │   ├── CheckBoxTests.swift    # Basic checkbox functionality tests
 │   │   ├── GroupTests.swift       # Radio button group tests
 │   │   └── AnimationManangerTests.swift # Animation tests
 │   └── CheckBoxUITests/         # UI tests
-│       └── CheckBoxUITests.m    # UI interaction tests
+│       └── CheckBoxUITests.swift # UI interaction tests
 ├── Scripts/                     # Build automation scripts
 │   └── build-xcframework.sh     # Script to build XCFramework
 ├── Package.swift                # Swift Package Manager configuration
@@ -174,7 +174,7 @@ lipo -info Release-fat/BEMCheckBox.framework/BEMCheckBox
 
 The project includes two test suites:
 - **CheckBoxTests**: Unit tests for the BEMCheckBox framework
-- **CheckBoxUITests**: UI tests for the sample application (currently failing)
+- **CheckBoxUITests**: UI tests for the sample application
 
 ### Prerequisites
 - iOS Simulator with iOS 18.0+ (recommended: iPhone 16 or newer)
@@ -212,8 +212,6 @@ xcodebuild test \
 ```
 
 ### Running UI Tests
-
-**⚠️ Note**: The UI tests are currently failing and will need to be fixed in a future update.
 
 ```bash
 # Run all UI tests (using CheckBox scheme which includes UI tests)
@@ -255,7 +253,7 @@ xcodebuild test \
 - `AnimationManangerTests.swift`: Animation behavior tests (typo in filename is intentional - actual file name)
 
 **UI Tests (CheckBoxUITests)**:
-- `CheckBoxUITests.m`: End-to-end UI interaction tests
+- `CheckBoxUITests.swift`: End-to-end UI interaction tests
 
 ### Troubleshooting
 

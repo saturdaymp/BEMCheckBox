@@ -14,6 +14,7 @@
 		5B677EF123F2C3B4007FBFC2 /* BEMCheckBox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5643F12B1CDE722C0020E238 /* BEMCheckBox.framework */; };
 		5B677EF223F2C3B4007FBFC2 /* BEMCheckBox.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5643F12B1CDE722C0020E238 /* BEMCheckBox.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		C32537161B9231780059F394 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C32537151B9231780059F394 /* AppDelegate.swift */; };
+		1B2C3D4E5F60718293A4B5C6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2C3D4E5F60718293A4B5C7 /* SceneDelegate.swift */; };
 		C325371C1B9231780059F394 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C325371A1B9231780059F394 /* Main.storyboard */; };
 		C325371E1B9231780059F394 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C325371D1B9231780059F394 /* Images.xcassets */; };
 		C32537211B9231780059F394 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = C325371F1B9231780059F394 /* LaunchScreen.xib */; };
@@ -23,7 +24,7 @@
 		C3DFB9BA1BBA475B00D2F8B4 /* AnimationManangerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3DFB9B91BBA475B00D2F8B4 /* AnimationManangerTests.swift */; };
 		C3DFB9BD1BBD0E2800D2F8B4 /* BEMAnimationsTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3DFB9BC1BBD0E2800D2F8B4 /* BEMAnimationsTableViewController.swift */; };
 		C3E594901BC220C7005EA38B /* BEMCurrentSetupTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3E5948F1BC220C7005EA38B /* BEMCurrentSetupTableViewController.swift */; };
-		FC76C2451D7A121200EE3AA4 /* CheckBoxUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = FC76C2441D7A121200EE3AA4 /* CheckBoxUITests.m */; };
+		FC76C2451D7A121200EE3AA4 /* CheckBoxUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC76C2441D7A121200EE3AA4 /* CheckBoxUITests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,7 +67,6 @@
 
 /* Begin PBXFileReference section */
 		5643F12B1CDE722C0020E238 /* BEMCheckBox.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = BEMCheckBox.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		5643F12D1CDE722C0020E238 /* CheckBox.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CheckBox.h; sourceTree = "<group>"; };
 		5643F12F1CDE722C0020E238 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		5B677ED123F2B168007FBFC2 /* BEMPathManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = BEMPathManager.swift; path = ../Classes/BEMPathManager.swift; sourceTree = "<group>"; };
 		5B677ED223F2B168007FBFC2 /* BEMCheckBox.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = BEMCheckBox.swift; path = ../Classes/BEMCheckBox.swift; sourceTree = "<group>"; };
@@ -75,6 +75,7 @@
 		C325370D1B9231780059F394 /* CheckBox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CheckBox.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C32537111B9231780059F394 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		C32537151B9231780059F394 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1B2C3D4E5F60718293A4B5C7 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		C325371B1B9231780059F394 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C325371D1B9231780059F394 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		C32537201B9231780059F394 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
@@ -87,7 +88,7 @@
 		C3DFB9BC1BBD0E2800D2F8B4 /* BEMAnimationsTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BEMAnimationsTableViewController.swift; sourceTree = "<group>"; };
 		C3E5948F1BC220C7005EA38B /* BEMCurrentSetupTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BEMCurrentSetupTableViewController.swift; sourceTree = "<group>"; };
 		FC76C2421D7A121200EE3AA4 /* CheckBoxUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CheckBoxUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		FC76C2441D7A121200EE3AA4 /* CheckBoxUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CheckBoxUITests.m; sourceTree = "<group>"; };
+		FC76C2441D7A121200EE3AA4 /* CheckBoxUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckBoxUITests.swift; sourceTree = "<group>"; };
 		FC76C2461D7A121200EE3AA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -127,7 +128,6 @@
 		5643F12C1CDE722C0020E238 /* BEMCheckBox */ = {
 			isa = PBXGroup;
 			children = (
-				5643F12D1CDE722C0020E238 /* CheckBox.h */,
 				5643F12F1CDE722C0020E238 /* Info.plist */,
 			);
 			path = BEMCheckBox;
@@ -168,6 +168,7 @@
 			isa = PBXGroup;
 			children = (
 				C32537151B9231780059F394 /* AppDelegate.swift */,
+				1B2C3D4E5F60718293A4B5C7 /* SceneDelegate.swift */,
 				C325371A1B9231780059F394 /* Main.storyboard */,
 				C39F1AB61BAFEAA400E8A023 /* BEMMainViewController.swift */,
 				C3DFB9BC1BBD0E2800D2F8B4 /* BEMAnimationsTableViewController.swift */,
@@ -220,23 +221,13 @@
 		FC76C2431D7A121200EE3AA4 /* CheckBoxUITests */ = {
 			isa = PBXGroup;
 			children = (
-				FC76C2441D7A121200EE3AA4 /* CheckBoxUITests.m */,
+				FC76C2441D7A121200EE3AA4 /* CheckBoxUITests.swift */,
 				FC76C2461D7A121200EE3AA4 /* Info.plist */,
 			);
 			path = CheckBoxUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
-
-/* Begin PBXHeadersBuildPhase section */
-		5643F1281CDE722C0020E238 /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
 		5643F12A1CDE722C0020E238 /* BEMCheckBox */ = {
@@ -245,7 +236,6 @@
 			buildPhases = (
 				5643F1261CDE722C0020E238 /* Sources */,
 				5643F1271CDE722C0020E238 /* Frameworks */,
-				5643F1281CDE722C0020E238 /* Headers */,
 				5643F1291CDE722C0020E238 /* Resources */,
 			);
 			buildRules = (
@@ -414,6 +404,7 @@
 				C39F1AB71BAFEAA400E8A023 /* BEMMainViewController.swift in Sources */,
 				C3DFB9BD1BBD0E2800D2F8B4 /* BEMAnimationsTableViewController.swift in Sources */,
 				C32537161B9231780059F394 /* AppDelegate.swift in Sources */,
+				1B2C3D4E5F60718293A4B5C6 /* SceneDelegate.swift in Sources */,
 				C3E594901BC220C7005EA38B /* BEMCurrentSetupTableViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -432,7 +423,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FC76C2451D7A121200EE3AA4 /* CheckBoxUITests.m in Sources */,
+				FC76C2451D7A121200EE3AA4 /* CheckBoxUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -758,6 +749,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = borisemorine.CheckBoxUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
 				TEST_TARGET_NAME = CheckBox;
 			};
 			name = Debug;
@@ -780,6 +772,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = borisemorine.CheckBoxUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
 				TEST_TARGET_NAME = CheckBox;
 			};
 			name = Release;

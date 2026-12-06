@@ -16,20 +16,19 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0 # Required for Calculate Version step (e.g. GitVersion)
 
       - name: Install GitVersion
-        uses: gittools/actions/gitversion/setup@51d325634925d7d9ce0a7efc2c586c0bc2b9eee6 #v3.2.1
+        uses: gittools/actions/gitversion/setup@220647997b450f3e9364b6cf6a357197f17d924b #v4.7.2
         with:
           versionSpec: '6.3.0'
 
       - name: Determine Version
         id: gitversion
-        uses: gittools/actions/gitversion/execute@51d325634925d7d9ce0a7efc2c586c0bc2b9eee6 #v3.2.1
+        uses: gittools/actions/gitversion/execute@220647997b450f3e9364b6cf6a357197f17d924b #v4.7.2
         with:
-          useConfigFile: true
           updateProjectFiles: true
 
       - name: Show SDKS
@@ -52,7 +51,7 @@ jobs:
       # Upload the directory, not a zip file, as uploading an artifact will automatically zip it
       # and we don't want a zip in a zip.
       - name: Upload Build Artifacts to GitHub Workflow
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: BEMCheckBox-v${{ steps.gitversion.outputs.majorMinorPatch }}.xcframework
           path: Temp/Release-fat/BEMCheckBox.xcframework
@@ -60,7 +59,7 @@ jobs:
       # Required to add the binary to the GitHub release.
       - name: Install GitReleaseManager
         if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')
-        uses: gittools/actions/gitreleasemanager/setup@51d325634925d7d9ce0a7efc2c586c0bc2b9eee6 #v3.2.1
+        uses: gittools/actions/gitreleasemanager/setup@220647997b450f3e9364b6cf6a357197f17d924b #v4.7.2
         with:
           versionSpec: '0.20.0'
 
